@@ -3,7 +3,7 @@
 
 - **Applicant Name:** Rangoli Raj Srivastava
 - **Chosen Task:** Task 2 — Build a useful VIT-centric project
-- **Frontend Repository:** `[PASTE_YOUR_UI_REPO_URL_HERE]`
+- **Frontend Repository:** `repo url`
 
 ## Project Summary
 A deterministic Python rule engine and FastAPI backend that helps VIT students generate clash-free FFCS timetables. It evaluates boolean schedule constraints (double-CAT day prevention, 8:00 AM avoidance, 5:00 PM cutoff, long-walk penalties), faculty preference tiers (preferred, backup, excluded), and subject priorities to output a Master Timetable alongside priority-based variants.
